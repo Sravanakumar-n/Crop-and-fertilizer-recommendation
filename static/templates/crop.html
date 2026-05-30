@@ -1,0 +1,29 @@
+{% extends "layout.html" %}
+
+{% block content %}
+    <form action="/predict" method="post">
+        
+        <label for="Nitrogen" style="font-size:130%;"><b>Nitrogen:</b></label><br>
+        <input type="number" min="1" max="200" name="Nitrogen" placeholder="Nitrogen in soil" class="box" required="required" /><br><br>
+        
+        <label for="Phosphorous" style="font-size:130%;"><b>Phosphorous:</b></label><br>
+        <input type="number" step="any" min="1" max="200" name="Phosphorous" placeholder="Phosphorous in soil" class="box" required="required" /><br><br>
+        
+        <label for="Potassium" style="font-size:130%;"><b>Pottasium:</b></label><br>
+        <input type="number" step="any" min="1" max="200" name="Potassium" placeholder="Potassium in soil" class="box" required="required"  /><br><br>
+        
+        <label for="Temperature" style="font-size:130%;"><b>Temperature:</b></label><br>
+        <input type="number" step="any" min="1" max="65" name="Temperature" placeholder="Temperature in degree" class="box" required="required" /><br><br>
+        
+        <label for="Humidity" style="font-size:130%;"><b>Humidity in %:</b></label><br>
+        <input type="number" step="any" min="1" max="100" name="Humidity" placeholder="Humidity in percentage" class="box" required="required" /><br><br>
+        
+        <label for="PH" style="font-size:130%;"><b>PH:</b></label><br>
+        <input type="number" step="any" min="1" max="14" name="PH" placeholder="PH from 1-14" class="box" required="required" /><br><br>
+        
+        <label for="Rainfall" style="font-size:130%;"><b>Rainfall in mm:</b></label><br>
+        <input type="number" step="any" min="" max="" name="Rainfall" placeholder="Rainfall in mm" class="box" required="required" /><br><br>
+
+        <input type="submit" />
+    </form>
+{% endblock %} 

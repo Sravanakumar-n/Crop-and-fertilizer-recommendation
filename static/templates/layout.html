@@ -1,0 +1,59 @@
+<html >
+<head>
+  <title>Prediction</title>
+</head>
+<style>
+      input[type="submit"] {
+          background-color: #0066A2;
+          border-color: #0066A2;
+          border-style: outset;
+          color: white;
+          border: 1px solid #eee;
+          border-radius: 10px;
+          padding: 12px 25px;
+          font: bold 20px arial, sans-serif;
+          margin: 4px 2px;
+          cursor: pointer;
+      }
+      input[type="number"] {
+          font-family:courier;
+          height: 20px;
+          width: 190px;
+          border-radius: 10px;
+          text-align: center;
+      }
+      input[type="number"]::placeholder {
+          font-weight: lighter;
+          text-align: center;
+      }
+      body {
+            background: linear-gradient(#f69d3c, #3f87a6);
+              }
+      h1 {
+          color: white;
+          text-shadow: 1px 1px 2px red, 0 0 25px black;
+          font-family:courier;
+          font-size:50px;
+          font-weight: bold;
+      }
+      select {
+           width: 200px;
+           text-align-last:center;
+           border-radius: 10px;
+           font-family:courier;
+           font-size:15px;
+           font-weight: bold;
+           height: 25px;
+      }
+    </style>
+<body style="text-align:center;">
+    <br><br>
+    <!-- Main Input For Receiving Query to our ML -->
+    <div class = "container-fluid">
+      {% block content %}
+        
+      {% endblock %}   
+    </div>    
+</body>
+</html>     
+     
